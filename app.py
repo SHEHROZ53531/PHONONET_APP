@@ -297,7 +297,7 @@ digraph G { rankdir=LR; node [shape=box, style="rounded,filled", fillcolor="#eef
     st.caption("Data: RUHSOLD coarse-grained, 8,008 posts split 70/15/15. Models are trained on clean text only and tested on noisy copies.")
 
 # ============================================================================= navigation
-PAGES = {"🏠  Home": page_home, "🔬  Live demo": page_demo, "📊  Results": page_results, "🧠  Architecture": page_arch}
+PAGES = {" Home": page_home, "  Live demo": page_demo, "  Results": page_results, "  Architecture": page_arch}
 with st.sidebar:
     st.markdown("### 🛡️ PhonoNet")
     st.caption("Roman Urdu hate-speech detection under spelling noise")

@@ -1,0 +1,13 @@
+{
+  "max_len": 128,
+  "vocab_size": 329,
+  "num_classes": 2,
+  "class_names": [
+    "Hate-Offensive",
+    "Normal"
+  ],
+  "tensorflow": "2.20.0",
+  "keras": "3.13.2",
+  "sklearn": "1.6.1",
+  "test_macro_f1_clean": 0.8654
+}

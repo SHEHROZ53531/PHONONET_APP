@@ -1,0 +1,10 @@
+streamlit
+tensorflow
+numpy
+pandas
+scipy
+matplotlib
+altair
+joblib
+# the TF-IDF model in export/ was saved with this exact version
+scikit-learn==1.6.1
